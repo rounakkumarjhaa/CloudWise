@@ -5,7 +5,6 @@
 - **Project Name:** CloudWise: Service-Model & Cost Advisor
 - **Student Name:** Rounak Kumar
 - **Roll Number:** `2500321540157`
-- **Personal Roll-Number Variant:** `[INSERT_YOUR_ROLL_NUMBER_VARIANT_IF_APPLICABLE]`
 - **Problem Chosen:** Problem 2 — CloudWise (ABES Engineering College Cloud Hackathon 2026 · 25VA302)
 - **Summary (≤ 15 words):** Advises startups on cloud service models, deployment models, elastic scaling, and monthly costs.
 

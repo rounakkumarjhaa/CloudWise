@@ -17,7 +17,6 @@ export const PROJECT_META = {
   problemNumber: 2,
   studentName: "Rounak Kumar",
   rollNumber: "2500321540157",
-  personalVariant: "[INSERT_YOUR_ROLL_NUMBER_VARIANT_IF_APPLICABLE]",
   currency: "INR",
   currencySymbol: "₹",
 };

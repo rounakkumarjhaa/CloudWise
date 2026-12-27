@@ -22,7 +22,6 @@ Copy-paste helper mapped directly to the **ABES Engineering College Cloud Hackat
 
 ## Pre-Submission Verification Checklist
 
-- [ ] **Personal Roll-Number Variant** (Email Rule #8): Replace `[INSERT_YOUR_ROLL_NUMBER_VARIANT_IF_APPLICABLE]` in `src/config/cloudwise.config.js` and `README.md` with your assigned variant for roll suffix `57` (if applicable).
 - [ ] **Zero-Cost Only:** No credit/debit card entered on Vercel, Neon/Supabase, GitHub, or Hugging Face.
 - [ ] **Environment Variables on Vercel:** `DATABASE_URL` and `ROLL_NO=2500321540157` set (plus optional `HF_API_TOKEN`).
 - [ ] **No Secrets in Git:** Only `.env.example` committed; `.env.local` ignored.
