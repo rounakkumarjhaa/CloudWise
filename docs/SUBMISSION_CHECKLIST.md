@@ -10,8 +10,8 @@ Copy-paste helper mapped directly to the **ABES Engineering College Cloud Hackat
 | **Full Name** | `Rounak Kumar` |
 | **Section** | `[SELECT: CSE 1 / CSE 2 / CSE 3 / CSE AIML / CSE DS]` |
 | **Problem Chosen** | `2 CloudWise` |
-| **Deployed Frontend URL** | `[YOUR_VERCEL_URL]` |
-| **Backend `/health` URL** | `[YOUR_VERCEL_URL]/health` |
+| **Deployed Frontend URL** | `https://cloudwiser.vercel.app` |
+| **Backend `/health` URL** | `https://cloudwiser.vercel.app/health` |
 | **Public GitHub Repository URL** | `https://github.com/rounakkumarjhaa/CloudWiser` |
 | **Demo Video Link (2 to 3 min)** | `[UNLISTED_YOUTUBE_OR_GOOGLE_DRIVE_URL_WITH_VIEW_ACCESS]` |
 | **Architecture Diagram** | Upload `docs/architecture.png` |

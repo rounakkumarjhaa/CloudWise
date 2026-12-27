@@ -156,8 +156,8 @@ Accepts `{ "description": "food delivery app for 3000 users with 500 GB storage 
 
 ## 7. Important Links
 
-- **Live Frontend URL:** `[ADD_DEPLOYED_VERCEL_URL_HERE]`
-- **Health Check URL:** `[ADD_DEPLOYED_VERCEL_URL_HERE]/health`
+- **Live Frontend URL:** https://cloudwiser.vercel.app
+- **Health Check URL:** https://cloudwiser.vercel.app/health
 - **Public GitHub Repository:** https://github.com/rounakkumarjhaa/CloudWiser
 - **2–3 Minute Demo Video:** `[ADD_DEMO_VIDEO_URL_HERE]`
 
