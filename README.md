@@ -158,7 +158,7 @@ Accepts `{ "description": "food delivery app for 3000 users with 500 GB storage 
 
 - **Live Frontend URL:** `[ADD_DEPLOYED_VERCEL_URL_HERE]`
 - **Health Check URL:** `[ADD_DEPLOYED_VERCEL_URL_HERE]/health`
-- **Public GitHub Repository:** https://github.com/rounakkumarjhaa/cloudwise-abes-hackathon-2026
+- **Public GitHub Repository:** https://github.com/rounakkumarjhaa/CloudWiser
 - **2–3 Minute Demo Video:** `[ADD_DEMO_VIDEO_URL_HERE]`
 
 ## 8. Declaration
