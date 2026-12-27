@@ -12,8 +12,8 @@ Copy-paste helper mapped directly to the **ABES Engineering College Cloud Hackat
 | **Problem Chosen** | `2 CloudWise` |
 | **Deployed Frontend URL** | `https://cloudwiser.vercel.app` |
 | **Backend `/health` URL** | `https://cloudwiser.vercel.app/health` |
-| **Public GitHub Repository URL** | `https://github.com/rounakkumarjhaa/CloudWiser` |
-| **Demo Video Link (2 to 3 min)** | `[UNLISTED_YOUTUBE_OR_GOOGLE_DRIVE_URL_WITH_VIEW_ACCESS]` |
+| **Public GitHub Repository URL** | `https://github.com/rounakkumarjhaa/CloudWise` |
+| **Demo Video Link (2 to 3 min)** | `https://youtu.be/YFUYh4hBxzQ?si=qAbKKKkr6nfU6wTz` |
 | **Architecture Diagram** | Upload `docs/architecture.png` |
 | **Cloud Services Used for Each Layer** | Frontend: Vercel Hobby (PaaS) · Backend: Vercel Serverless API Routes (PaaS/FaaS) · Database: Neon/Supabase Postgres Free Tier (DBaaS) · Object Storage: Not needed · Source Control: GitHub Free (SaaS) · Optional AI Bonus: Hugging Face Inference API free tier (with local parser fallback) |
 | **Test Login for Evaluators** | `No login required (public advisor — all pages and APIs accessible directly)` |
