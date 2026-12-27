@@ -1,0 +1,29 @@
+{
+  "name": "cloudwise-abes-hackathon-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CloudWise: Service-Model and Cost Advisor for ABES Engineering College Cloud Hackathon 2026 (Problem 2)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "verify:math": "node scripts/verify-calculator.mjs"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.3",
+    "jspdf": "^2.5.2",
+    "jspdf-autotable": "^3.8.4",
+    "lucide-react": "^0.469.0",
+    "next": "^15.5.12",
+    "pg": "^8.13.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.6",
+    "tailwindcss": "^4.0.6"
+  }
+}
